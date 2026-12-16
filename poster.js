@@ -105,16 +105,15 @@ const { data: respMusica } = await supabase
     .eq('id', musicaCarro)
     .maybeSingle();
 
-
-const nomeMusica = respMusica.label_resp + ".mp3";
-const musica = new Audio(nomeMusica);
-musica.play();
-
+if (musicaCarro) {
+    const nomeMusica = respMusica.label_resp + ".mp3";
+    const musica = new Audio(nomeMusica);
+    musica.play();
+}
 
 botao.addEventListener('click', () => {
     event.preventDefault();
     sessionStorage.removeItem(ficha_rascunho);
-    musica.pause();
     window.location.href = "index.html";
 });
 

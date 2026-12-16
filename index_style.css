@@ -197,7 +197,7 @@ dialog p {
   height: 80%;
 }
 
-.indicadas .perfil .imagem-perfil {
+.indicadas .perfil .imagem-perfil, .indicadas .fotos_poster .imagem-perfil {
   width: 70%;
   max-width: 450px;
   height: 85%;
@@ -205,15 +205,20 @@ dialog p {
   margin: 80px;
 }
 
-.indicadas .perfil .poster {
-  width: 450px;
-  height: 85%;
+.indicadas .fotos_poster .poster {
+  width: 500px;
+  height: 700px;
   object-fit: cover;
   margin: 80px;
 }
 
 .indicadas .fotos_poster {
   height: 800px;
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .indicadas .perfil .perguntas-box,
