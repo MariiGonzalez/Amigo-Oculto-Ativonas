@@ -212,6 +212,10 @@ dialog p {
   margin: 80px;
 }
 
+.indicadas .fotos_poster {
+  height: 800px;
+}
+
 .indicadas .perfil .perguntas-box,
 .indicadas .perfil .perguntas-box-misterio {
   width: 70%;
