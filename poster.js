@@ -95,7 +95,7 @@ const { data: indicada } = await supabase
 document.getElementById('filmeAtriz').innerHTML = indicada.filme;
 document.getElementById('nomeAtriz').innerHTML = indicada.nome;
 document.getElementById('imagemGala').innerHTML = `<img src="${indicada.foto_gala}" alt="Foto Gala">`;
-document.getElementById('imagemPoster').innerHTML = `<img src="${indicada.foto_poster}" alt="Foto Gala">`;
+document.getElementById('imagemPoster').innerHTML = `<img src="${indicada.foto_poster}" alt="Foto Poster" id="fotoPoster">`;
 
 const musicaCarro = indicada.musica_carro;
 
@@ -116,6 +116,15 @@ botao.addEventListener('click', () => {
     sessionStorage.removeItem(ficha_rascunho);
     window.location.href = "index.html";
 });
+
+if (idIndicada == "36f04acb-0071-422d-a980-da622c33aad5") {
+    const poster = document.getElementById('fotoPoster');
+
+    poster.addEventListener('click', () => {
+        document.getElementById("fotoPoster").src = "Poster_Rafa_2.svg";
+    });
+}
+
 
 
 
